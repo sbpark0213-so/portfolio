@@ -62,6 +62,19 @@
       ],
       "url": "https://metric-dictionary-eta.vercel.app/",
       "img": "img/w5.png"
+    },
+    {
+      "week": 5,
+      "title": "지표사전(인사조직)",
+      "line": "인사 지표마다 정의서 한 장을 두고, 카드는 그 정의서대로만 계산합니다. 계산은 브라우저 안에서 돌고 데이터는 밖으로 나가지 않습니다",
+      "judgment": "재직자는 기준일에 입사일이 지났고 퇴사일이 비었거나 기준일 뒤인 사람으로 세고, 인원을 payroll 행 수로 세지 않으며, 12월 수당급여는 한 달 뒤에 지급되므로 12월 초과근로로 읽지 않고, 부서는 현재 소속 기준임을 밝힌다.",
+      "ai": [
+        "Claude Code (MCP · 서브에이전트)",
+        "BigQuery",
+        "Gemini"
+      ],
+      "url": "https://my-metrics-swart.vercel.app/",
+      "img": ""
     }
   ],
   "proposal": null
